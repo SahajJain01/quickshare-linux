@@ -1,0 +1,13 @@
+#!/bin/sh
+# Run the local checkout without installing the app into the system.
+set -eu
+SELF=$(readlink -f -- "$0")
+APP_ROOT=$(CDPATH= cd -- "$(dirname -- "$SELF")/.." && pwd -P)
+PYTHON="$APP_ROOT/.venv/bin/python"
+if [ ! -x "$PYTHON" ]; then
+    printf '%s\n' 'Quick Share development environment is missing. See README.md.' >&2
+    exit 1
+fi
+unset PYTHONHOME
+PYTHONPATH="$APP_ROOT/src" PYTHONNOUSERSITE=1 \
+    exec "$PYTHON" -P -B -m qsdesktop "$@"

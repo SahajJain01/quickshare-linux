@@ -1,0 +1,9 @@
+# Isolated development/runtime environment (Python 3.14 on the tested host)
+# GTK3 and PyGObject are supplied by the host, not this file.
+zeroconf==0.154.1
+ifaddr==0.2.0
+cryptography==51.0.1
+protobuf==7.37.0
+tqdm==4.70.2
+cffi==2.1.1
+pycparser==3.12

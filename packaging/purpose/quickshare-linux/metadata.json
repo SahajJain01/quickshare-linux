@@ -1,0 +1,5 @@
+{
+  "KPlugin": {"Id":"quickshare-linux", "Name":"Quick Share", "Icon":"quickshare-linux"},
+  "X-Purpose-PluginTypes": ["Export"],
+  "X-Purpose-Constraints": ["application:quickshare-linux.desktop"]
+}

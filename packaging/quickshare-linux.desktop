@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Quick Share for Linux
+GenericName=Local file sharing
+Comment=Share files, text and links with nearby Android devices
+Exec=quickshare-linux -- %F
+TryExec=quickshare-linux
+Icon=quickshare-linux
+Terminal=false
+Categories=Network;FileTransfer;
+Keywords=Android;Nearby;Send;Receive;Sharing;
+StartupNotify=true
